@@ -1,0 +1,1 @@
+No-template FastAPI wrapper for the original Tkinter script. Use /docs for swagger UI or upload via /upload endpoint.
